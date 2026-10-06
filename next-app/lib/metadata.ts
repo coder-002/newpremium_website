@@ -45,7 +45,7 @@ const META: Record<PageKey, { title: [string, string]; description: [string, str
   },
   tablet: {
     title: ["Premium Mobile Collector", "Premium Mobile Collector"],
-    description: ["Digital collection app for field teams with real-time sync and instant receipts.", "वास्तविक समय सिंक र तुरुन्त रसिदसहित फिल्ड टोलीका लागि डिजिटल सङ्कलन एप।"],
+    description: ["Digital collection app for field teams with real-time sync and instant receipts.", "वास्तविक समय सिंक र तुरुन्त रसिदसहित फिल्ड टीमका लागि डिजिटल सङ्कलन एप।"],
   },
   about: {
     title: ["About Us", "हाम्रोबारे"],
@@ -53,7 +53,7 @@ const META: Record<PageKey, { title: [string, string]; description: [string, str
   },
   contact: {
     title: ["Contact & Request a Demo", "सम्पर्क र डेमो अनुरोध"],
-    description: ["Schedule a Premium CBS demo or talk to our team in Tinkune, Kathmandu.", "Premium CBS डेमो तालिका गर्नुहोस् वा तिनकुने, काठमाडौंस्थित हाम्रो टोलीसँग कुरा गर्नुहोस्।"],
+    description: ["Schedule a Premium CBS demo or talk to our team in Tinkune, Kathmandu.", "Premium CBS डेमो तालिका गर्नुहोस् वा तिनकुने, काठमाडौंस्थित हाम्रो टीमसँग कुरा गर्नुहोस्।"],
   },
 };
 

@@ -9,7 +9,7 @@ const PRODUCTS = ["Premium CBS", "Premium CBS Lite", "Mobile Banking", "ATM Bank
 export default function DemoForm({ lang }: { lang: Lang }) {
   const copy: DemoFormCopy = {
     title: pick(lang, "Schedule a Demo", "डेमो तालिका गर्नुहोस्"),
-    subtitle: pick(lang, "Fill in your details — our team will reach out within one business day.", "आफ्नो विवरण भर्नुहोस् — हाम्रो टोलीले एक कार्य दिनभित्र सम्पर्क गर्नेछ।"),
+    subtitle: pick(lang, "Fill in your details — our team will reach out within one business day.", "आफ्नो विवरण भर्नुहोस् — हाम्रो टीमले एक कार्य दिनभित्र सम्पर्क गर्नेछ।"),
     name: pick(lang, "Your name *", "तपाईंको नाम *"),
     namePh: ta(lang, "placeholder", "Rajesh Shrestha"),
     designation: pick(lang, "Designation *", "पद *"),
@@ -35,7 +35,7 @@ export default function DemoForm({ lang }: { lang: Lang }) {
     sendError: pick(lang, "Sorry, we couldn't send your request. Please try again or call us at +977 9801905102.", "माफ गर्नुहोस्, अनुरोध पठाउन सकिएन। कृपया फेरि प्रयास गर्नुहोस् वा +977 9801905102 मा फोन गर्नुहोस्।"),
     required: pick(lang, "Please fill in all required fields.", "कृपया सबै आवश्यक फिल्डहरू भर्नुहोस्।"),
     successTitle: pick(lang, "Request received!", "अनुरोध प्राप्त भयो!"),
-    successDesc: pick(lang, "Thank you. Our team will contact you within one business day to confirm your demo.", "धन्यवाद। हाम्रो टोलीले एक कार्य दिनभित्र तपाईंलाई सम्पर्क गर्नेछ।"),
+    successDesc: pick(lang, "Thank you. Our team will contact you within one business day to confirm your demo.", "धन्यवाद। हाम्रो टीमले एक कार्य दिनभित्र तपाईंलाई सम्पर्क गर्नेछ।"),
     meantime: t(lang, "In the meantime, feel free to call us at"),
   };
   return <DemoFormClient copy={copy} />;

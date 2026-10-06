@@ -280,7 +280,7 @@ export default function AboutPage({ lang }: { lang: Lang }) {
       <section id="our-team" className="section team-section">
         <div className="section-inner">
           <div className="section-eyebrow">{t(lang, "Our Team")}</div>
-          <h2 className="section-title">{t(lang, "The people behind the platform.")}</h2>
+          <h2 className="section-title">{t(lang, "The people behind the company.")}</h2>
           <p className="section-desc">Meet the leaders guiding Premium Technologies, backed by a dedicated team of developers, support specialists, and banking domain experts.</p>
           {TEAM_GROUPS.map((group) => (
             <Fragment key={group.title}>
