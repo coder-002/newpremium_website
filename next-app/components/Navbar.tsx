@@ -72,41 +72,47 @@ export default function Navbar({ lang }: { lang: Lang }) {
         <li>
           <Link href={href(lang, "home")} className={isActive("home") ? "active" : undefined} onClick={closeAll}>{l.home}</Link>
         </li>
-        <li className={`nav-item${productsOpen ? " open" : ""}`} data-menu="products">
-          <a
-            href={href(lang, "products")}
-            className={isActive("products") ? "active" : undefined}
-            aria-expanded={productsOpen}
-            onClick={(e) => {
-              e.preventDefault();
-              setProductsOpen((open) => !open);
+          <li
+            className={`nav-item${productsOpen ? " open" : ""}`}
+            data-menu="products"
+            onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setProductsOpen(false);
             }}
           >
-            <span>{l.products}</span>
-            <span className="nav-caret" aria-hidden="true">
-              <ChevronDown size={14} strokeWidth={1.5} />
-            </span>
-          </a>
-          <ul className="nav-dropdown">
-            <li className="nav-dropdown-panel">
-              {PRODUCT_LINKS.map((p) => (
-                <Link key={p.page} href={href(lang, p.page)} className={isActive(p.page) ? "active" : undefined} onClick={closeAll}>
-                  <span>{p.label}</span>
-                  {p.isNew && <span className="nav-meta-tag">{l.isNew}</span>}
-                </Link>
-              ))}
-            </li>
-          </ul>
-        </li>
-        <li>
-          <Link href={href(lang, "about")} className={isActive("about") ? "active" : undefined} onClick={closeAll}>{l.about}</Link>
-        </li>
-        <li>
-          <Link href={href(lang, "contact")} className={isActive("contact") ? "active" : undefined} onClick={closeAll}>{l.contact}</Link>
-        </li>
-        <li className="nav-mobile-cta">
-          <Link className="nav-cta" href={href(lang, "contact")} onClick={closeAll}>{l.demo}</Link>
-        </li>
+            <a
+              href={href(lang, "products")}
+              className={isActive("products") ? "active" : undefined}
+              aria-expanded={productsOpen}
+              onClick={(e) => {
+                e.preventDefault();
+                setProductsOpen((open) => !open);
+              }}
+            >
+              <span>{l.products}</span>
+              <span className="nav-caret" aria-hidden="true">
+                <ChevronDown size={14} strokeWidth={1.5} />
+              </span>
+            </a>
+            <ul className="nav-dropdown">
+              <li className="nav-dropdown-panel">
+                {PRODUCT_LINKS.map((p) => (
+                  <Link key={p.page} href={href(lang, p.page)} className={isActive(p.page) ? "active" : undefined} onClick={closeAll}>
+                    <span>{p.label}</span>
+                    {p.isNew && <span className="nav-meta-tag">{l.isNew}</span>}
+                  </Link>
+                ))}
+              </li>
+            </ul>
+          </li>
+          <li>
+            <Link href={href(lang, "about")} className={isActive("about") ? "active" : undefined} onClick={closeAll}>{l.about}</Link>
+          </li>
+          <li>
+            <Link href={href(lang, "contact")} className={isActive("contact") ? "active" : undefined} onClick={closeAll}>{l.contact}</Link>
+          </li>
+          <li className="nav-mobile-cta">
+            <Link className="nav-cta" href={href(lang, "contact")} onClick={closeAll}>{l.demo}</Link>
+          </li>
       </ul>
       <div className="nav-right">
         <button

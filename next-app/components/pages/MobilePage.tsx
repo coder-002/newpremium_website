@@ -21,28 +21,28 @@ export default function MobilePage({ lang }: { lang: Lang }) {
           </div>
           <div className="app-stage" data-app-slider="">
             <div className="app-slides">
-              <figure className="app-slide is-active" data-name="mBank" data-note="mBank Technologies">
-                <Image src="/assets/images/products/mbank.png" width={704} height={957} loading="eager" alt={ta(lang, "alt", "mBank app on a phone")} />
-              </figure>
-              <figure className="app-slide" data-name="iSmart" data-note="DevanaSoft">
-                <Image src="/assets/images/products/ismart.png" width={705} height={957} loading="eager" alt={ta(lang, "alt", "iSmart digital banking app on a phone")} />
-              </figure>
+                <figure className="app-slide is-active" data-name="iSmart" data-note="DevanaSoft">
+                  <Image src="/assets/images/products/ismart.png" width={705} height={957} loading="eager" alt={ta(lang, "alt", "iSmart digital banking app on a phone")} />
+                </figure>
+                <figure className="app-slide" data-name="mBank" data-note="mBank Technologies">
+                  <Image src="/assets/images/products/mbank.png" width={704} height={957} loading="eager" alt={ta(lang, "alt", "mBank app on a phone")} />
+                </figure>
             </div>
             <div className="app-stage-bar">
               <button type="button" className="app-nav" data-dir="-1" aria-label={ta(lang, "aria-label", "Previous app")}>
                 <ChevronLeft size={16} strokeWidth={1.5} aria-hidden="true" />
               </button>
               <div className="app-caption">
-                <strong>mBank</strong>
-                <span>mBank Technologies</span>
+                <strong>iSmart</strong>
+                <span>DevanaSoft</span>
               </div>
               <button type="button" className="app-nav" data-dir="1" aria-label={ta(lang, "aria-label", "Next app")}>
                 <ChevronRight size={16} strokeWidth={1.5} aria-hidden="true" />
               </button>
             </div>
             <div className="app-dots">
-              <button type="button" className="is-active" aria-label={ta(lang, "aria-label", "Show mBank")} />
-              <button type="button" aria-label={ta(lang, "aria-label", "Show iSmart")} />
+              <button type="button" className="is-active" aria-label={ta(lang, "aria-label", "Show iSmart")} />
+              <button type="button" aria-label={ta(lang, "aria-label", "Show mBank")} />
             </div>
           </div>
         </div>
