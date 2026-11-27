@@ -1,6 +1,7 @@
 "use client";
 
 import { type FormEvent, useState } from "react";
+import { CheckCircle2 } from "lucide-react";
 
 type Option = { value: string; label: string };
 
@@ -121,12 +122,14 @@ export default function DemoFormClient({ copy }: { copy: DemoFormCopy }) {
         </form>
       </div>
       <div className="form-success" id="form-success" style={sent ? { display: "block" } : undefined}>
-        <div className="form-success-icon">✅</div>
+        <div className="form-success-icon" aria-hidden="true">
+          <CheckCircle2 size={24} strokeWidth={1.5} />
+        </div>
         <div className="form-success-title">{copy.successTitle}</div>
         <div className="form-success-desc">{copy.successDesc}</div>
-        <div style={{ marginTop: "1.5rem", padding: "1rem", background: "var(--surface)", borderRadius: 10, fontSize: "0.85rem", color: "var(--muted)" }}>
+        <div className="form-success-note">
           {copy.meantime}{" "}
-          <a href="tel:+9779801130700" style={{ color: "var(--blue)", fontWeight: 600 }}>+977 9801905102</a>
+          <a href="tel:+9779801130700" className="tabular">+977 9801905102</a>
         </div>
       </div>
     </div>

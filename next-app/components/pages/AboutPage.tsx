@@ -1,34 +1,32 @@
-// Generated from the legacy index.html by scripts/convert_legacy.py, then maintained by hand.
-import { type CSSProperties, Fragment } from "react";
+import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { type Lang, t } from "@/lib/i18n";
-import { href } from "@/lib/routes";
+import { Award, CheckCircle2, Eye, Globe, Handshake, Lightbulb, Lock, Users } from "lucide-react";
 import PageEffects from "@/components/PageEffects";
 import { TEAM_GROUPS } from "@/data/team";
+import { type Lang, t } from "@/lib/i18n";
+import { href } from "@/lib/routes";
 
 export default function AboutPage({ lang }: { lang: Lang }) {
   return (
     <div id="page-about" className="page active">
       <section className="page-hero about-hero">
-        <div className="page-hero-bg" />
-        <div className="page-hero-grid" />
         <div className="about-hero-inner">
           <div className="about-hero-text">
-            <div className="page-hero-badge">{t(lang, "🇳🇵 Kathmandu, Nepal · Est. 2015")}</div>
-            <h1 className="page-hero-title">{t(lang, "Transforming Financial Institutions Through Smart Digital Banking Solutions")}</h1>
-            <p className="page-hero-lead">{t(lang, "Empowering Cooperatives & Microfinance Institutions with Secure, Scalable and Innovative Technology.")}</p>
+            <div className="page-hero-kicker">{t(lang, "Kathmandu, Nepal · Est. 2015")}</div>
+            <h1 className="page-hero-title">{t(lang, "Core banking software built in Nepal for Nepal's financial institutions")}</h1>
+            <p className="page-hero-lead">{t(lang, "Serving cooperatives and microfinance institutions with core banking, mobile, ATM, SMS, and field collection tools.")}</p>
           </div>
-          <div className="about-hero-chips">
-            <div className="about-hero-chip">
+          <div className="about-hero-stats">
+            <div className="about-hero-stat">
               <strong>12+</strong>
               <span>{t(lang, "Years of industry experience")}</span>
             </div>
-            <div className="about-hero-chip">
+            <div className="about-hero-stat">
               <strong>450+</strong>
               <span>{t(lang, "BFIs served")}</span>
             </div>
-            <div className="about-hero-chip">
+            <div className="about-hero-stat">
               <strong>7/7</strong>
               <span>{t(lang, "Provinces covered")}</span>
             </div>
@@ -49,36 +47,31 @@ export default function AboutPage({ lang }: { lang: Lang }) {
           <div className="about-stats-row">
             <div className="about-stat-box">
               <div className="about-stat-num">
-                12
-                <span className="accent">+</span>
+                12<span className="accent">+</span>
               </div>
               <div className="about-stat-label">{t(lang, "Years of industry experience")}</div>
             </div>
             <div className="about-stat-box">
               <div className="about-stat-num">
-                450
-                <span className="accent">+</span>
+                450<span className="accent">+</span>
               </div>
               <div className="about-stat-label">{t(lang, "BFIs served")}</div>
             </div>
             <div className="about-stat-box">
               <div className="about-stat-num">
-                7
-                <span className="accent">/7</span>
+                7<span className="accent">/7</span>
               </div>
               <div className="about-stat-label">{t(lang, "Provinces covered")}</div>
             </div>
             <div className="about-stat-box">
               <div className="about-stat-num">
-                5
-                <span className="accent">+</span>
+                5<span className="accent">+</span>
               </div>
               <div className="about-stat-label">{t(lang, "Solution partners")}</div>
             </div>
             <div className="about-stat-box">
               <div className="about-stat-num">
-                5
-                <span className="accent">+</span>
+                5<span className="accent">+</span>
               </div>
               <div className="about-stat-label">{t(lang, "Major products")}</div>
             </div>
@@ -87,9 +80,9 @@ export default function AboutPage({ lang }: { lang: Lang }) {
       </section>
       <section className="section about-journey">
         <div className="section-inner">
-          <div className="about-intro-text" style={{ maxWidth: "820px" }}>
+          <div className="about-intro-text">
             <div className="section-eyebrow">{t(lang, "Our Journey")}</div>
-            <h2 className="section-title">From Vision to Digital Transformation.</h2>
+            <h2 className="section-title">{t(lang, "From first deployment in 2015 to 450+ institutions")}</h2>
             <p>
               {t(lang, "Established in 2015, Premium Technologies has been focused on building affordable, secure, and user-friendly technology solutions for the banking and financial service industry. Our commitment to innovation, quality, and continuous improvement has enabled us to create solutions that support institutions in improving efficiency, strengthening governance, and delivering better services to their members and customers.")}
             </p>
@@ -100,80 +93,80 @@ export default function AboutPage({ lang }: { lang: Lang }) {
           </div>
         </div>
       </section>
-      <section className="section about-commitment">
+      <section className="section why-section">
         <div className="section-inner">
           <div className="section-eyebrow">{t(lang, "Our Commitment")}</div>
-          <h2 className="section-title">{t(lang, "Technology that creates meaningful value.")}</h2>
+          <h2 className="section-title">{t(lang, "Technology that creates meaningful value")}</h2>
           <p className="section-desc">
             {t(lang, "At Premium Technologies, we believe technology should not only automate processes but also create meaningful value for financial institutions and their customers. Our solutions are built around:")}
           </p>
           <div className="why-cbs-grid">
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">💡</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Lightbulb size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Innovation")}</div>
               <div className="why-cbs-desc">{t(lang, "Continuously adopting modern technologies and improving our products to meet changing industry requirements.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">🔒</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Lock size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Security")}</div>
               <div className="why-cbs-desc">{t(lang, "Providing reliable and secure digital banking environments for financial operations.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">🤝</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Handshake size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Customer Partnership")}</div>
               <div className="why-cbs-desc">{t(lang, "Building long-term relationships by understanding customer needs and delivering practical solutions.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">🏆</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Award size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Excellence")}</div>
               <div className="why-cbs-desc">{t(lang, "Maintaining quality, reliability, and performance across every solution we provide.")}</div>
             </div>
           </div>
-          <p className="section-desc" style={{ marginTop: "2rem" }}>
+          <p className="section-desc" style={{ marginTop: "24px" }}>
             {t(lang, "Our management team brings extensive experience and expertise in financial technology solutions, software product development, and banking platforms, enabling us to understand the unique challenges of the financial sector.")}
           </p>
         </div>
       </section>
       <section className="vision-band">
         <div className="vision-inner">
-          <div className="section-eyebrow" style={{ color: "var(--gold)", display: "block", textAlign: "center", marginBottom: "1rem" } as CSSProperties}>{t(lang, "Our Vision")}</div>
-          <h2 className="vision-title">Driving Innovation, Excellence & Digital Growth.</h2>
-          <div className="vm-divider" aria-hidden="true"></div>
-          <div className="section-eyebrow" style={{ color: "var(--gold)", display: "block", textAlign: "center", marginBottom: "1rem" } as CSSProperties}>{t(lang, "Our Mission")}</div>
+          <div className="section-eyebrow" style={{ color: "var(--gold)" }}>{t(lang, "Our Vision")}</div>
+          <h2 className="vision-title">{t(lang, "Steady digital banking infrastructure for every cooperative in Nepal")}</h2>
+          <div className="vm-divider" aria-hidden="true" />
+          <div className="section-eyebrow" style={{ color: "var(--gold)" }}>{t(lang, "Our Mission")}</div>
           <p className="vm-mission">
             {t(lang, "Empowering organizations with innovative, Secure and Sustainable technology solutions that drive growth and digital transformation.")}
           </p>
         </div>
       </section>
-      <section className="section about-core-values">
+      <section className="section">
         <div className="section-inner">
           <div style={{ textAlign: "center" }}>
-            <div className="section-eyebrow" style={{ display: "inline-block" }}>{t(lang, "Our Core Values")}</div>
+            <div className="section-eyebrow">{t(lang, "Our Core Values")}</div>
           </div>
-          <h2 className="section-title" style={{ textAlign: "center" }}>{t(lang, "The principles that guide how we work.")}</h2>
+          <h2 className="section-title" style={{ textAlign: "center" }}>{t(lang, "The principles that guide how we work")}</h2>
           <div className="why-cbs-grid values-grid">
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">🔍</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Eye size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Transparency")}</div>
               <div className="why-cbs-desc">{t(lang, "We ensure that decisions related to employment, performance, and compensation are fair, clear, and transparent.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">💡</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Lightbulb size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Innovation")}</div>
               <div className="why-cbs-desc">{t(lang, "We encourage employees to contribute innovative ideas, embrace new approaches, and continuously improve our processes.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">✅</div>
+              <div className="why-cbs-icon" aria-hidden="true"><CheckCircle2 size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Accountability")}</div>
               <div className="why-cbs-desc">{t(lang, "We take ownership of our responsibilities and remain committed to delivering quality results on time.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">🌍</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Globe size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Inclusiveness")}</div>
               <div className="why-cbs-desc">{t(lang, "We promote equal opportunity for everyone, regardless of gender, ethnicity, religion, disability, or background.")}</div>
             </div>
             <div className="why-cbs-card">
-              <div className="why-cbs-icon">🤝</div>
+              <div className="why-cbs-icon" aria-hidden="true"><Users size={18} strokeWidth={1.5} /></div>
               <div className="why-cbs-title">{t(lang, "Cooperation")}</div>
               <div className="why-cbs-desc">{t(lang, "We believe in teamwork, mutual support, and collective growth guided by the principles of cooperation.")}</div>
             </div>
@@ -182,10 +175,10 @@ export default function AboutPage({ lang }: { lang: Lang }) {
       </section>
       <section className="section timeline-section">
         <div className="section-inner">
-          <div style={{ textAlign: "center", marginBottom: "1rem" }}>
-            <div className="section-eyebrow" style={{ display: "inline-block" }}>{t(lang, "Our Journey")}</div>
+          <div style={{ textAlign: "center", marginBottom: "12px" }}>
+            <div className="section-eyebrow">{t(lang, "Our Journey")}</div>
           </div>
-          <h2 className="section-title" style={{ textAlign: "center" }}>{t(lang, "From one cooperative to 450+ BFIs nationwide.")}</h2>
+          <h2 className="section-title" style={{ textAlign: "center" }}>{t(lang, "From one cooperative to 450+ BFIs nationwide")}</h2>
           <div className="timeline">
             <div className="timeline-item">
               <div className="timeline-content-left">
@@ -243,7 +236,7 @@ export default function AboutPage({ lang }: { lang: Lang }) {
                   <li>{t(lang, "Updated MIS Dashboard")}</li>
                   <li>{t(lang, "Custom Report Builder")}</li>
                 </ul>
-                <div className="timeline-event-desc" style={{ marginTop: "0.5rem" }}>{t(lang, "Expanded our product team to support continuous innovation and future growth.")}</div>
+                <div className="timeline-event-desc" style={{ marginTop: "8px" }}>{t(lang, "Expanded our product team to support continuous innovation and future growth.")}</div>
               </div>
             </div>
             <div className="timeline-item">
@@ -259,7 +252,7 @@ export default function AboutPage({ lang }: { lang: Lang }) {
             </div>
             <div className="timeline-item">
               <div className="timeline-content-empty" />
-              <div className="timeline-dot" style={{ background: "var(--emerald)", boxShadow: "0 0 0 2px var(--emerald)", fontSize: "9px" } as CSSProperties}>{t(lang, "Now")}</div>
+              <div className="timeline-dot is-now">{t(lang, "Now")}</div>
               <div className="timeline-content-right">
                 <div className="timeline-year">{t(lang, "Today")}</div>
                 <div className="timeline-event-title">{t(lang, "450+ BFIs & Growing")}</div>
@@ -269,8 +262,8 @@ export default function AboutPage({ lang }: { lang: Lang }) {
                   <li>{t(lang, "Scalable cloud-based technology")}</li>
                   <li>{t(lang, "Future-ready financial platforms")}</li>
                 </ul>
-                <div className="timeline-event-desc" style={{ marginTop: "0.5rem" }}>
-                  {t(lang, "Our journey continues with a commitment to Driving Innovation Excellence & Digital Growth through technology, trust, and continuous transformation.")}
+                <div className="timeline-event-desc" style={{ marginTop: "8px" }}>
+                  {t(lang, "Our journey continues with a commitment to innovation, excellence, and digital growth through reliable technology and long-term support.")}
                 </div>
               </div>
             </div>
@@ -280,24 +273,19 @@ export default function AboutPage({ lang }: { lang: Lang }) {
       <section id="our-team" className="section team-section">
         <div className="section-inner">
           <div className="section-eyebrow">{t(lang, "Our Team")}</div>
-          <h2 className="section-title">{t(lang, "The people behind the company.")}</h2>
-          <p className="section-desc">Meet the leaders guiding Premium Technologies, backed by a dedicated team of developers, support specialists, and banking domain experts.</p>
+          <h2 className="section-title">{t(lang, "The people behind the company")}</h2>
+          <p className="section-desc">{t(lang, "Meet the leaders guiding Premium Technologies, backed by a dedicated team of developers, support specialists, and banking domain experts.")}</p>
           {TEAM_GROUPS.map((group) => (
             <Fragment key={group.title}>
               <h3 className="team-group-title">{t(lang, group.title)}</h3>
-              <div className="team-grid team-grid-3">
+              <div className="team-grid">
                 {group.members.map((m) => (
-                  <article key={m.name} className="team-card" style={{ "--team-a": m.colors[0], "--team-b": m.colors[1] } as CSSProperties}>
-                    <div className="team-card-top">
-                      <div className="team-avatar has-photo">
-                        <Image src={m.photo} width={400} height={400} alt={m.name} />
-                      </div>
+                  <article key={m.name} className="team-card">
+                    <div className="team-avatar">
+                      <Image src={m.photo} width={400} height={400} alt={m.name} />
                     </div>
-                    <div className="team-card-body">
-                      <div className="team-name">{m.name}</div>
-                      <div className="team-role">{t(lang, m.role)}</div>
-                      <div className="team-divider" />
-                    </div>
+                    <div className="team-name">{m.name}</div>
+                    <div className="team-role">{t(lang, m.role)}</div>
                   </article>
                 ))}
               </div>
@@ -307,12 +295,13 @@ export default function AboutPage({ lang }: { lang: Lang }) {
       </section>
       <section className="cta-section">
         <div className="cta-inner">
-          <div className="section-eyebrow" style={{ color: "var(--blue-light)", display: "block", textAlign: "center", marginBottom: "1.5rem" } as CSSProperties}>{t(lang, "Work With Us")}</div>
+          <div className="section-eyebrow" style={{ color: "var(--blue-light)", display: "inline-flex" }}>{t(lang, "Work With Us")}</div>
           <h2 className="cta-title">{t(lang, "Transform Your Institution with Premium Tech")}</h2>
-          <p className="cta-desc" style={{ marginBottom: "0.75rem" }}>{t(lang, "Join 450+ institutions powered by Premium CBS and experience smarter, secure, and scalable digital banking solutions.")}</p>
-          <p className="cta-desc">{t(lang, "Talk with our experts about your institution’s needs and discover how technology can help you grow.")}</p>
+          <p className="cta-desc">
+            {t(lang, "Join 450+ institutions powered by Premium CBS and talk with our team about your operational workflows and requirements.")}
+          </p>
           <div className="cta-actions">
-            <Link href={href(lang, "contact")} className="btn-primary" style={{ background: "var(--emerald)", boxShadow: "0 4px 20px rgba(16,185,129,0.4)" } as CSSProperties}>{t(lang, "Get in Touch")}</Link>
+            <Link href={href(lang, "contact")} className="btn-primary">{t(lang, "Get in Touch")}</Link>
             <Link href={href(lang, "products")} className="btn-ghost">{t(lang, "View Products")}</Link>
           </div>
         </div>

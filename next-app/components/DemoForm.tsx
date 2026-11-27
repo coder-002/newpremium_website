@@ -30,11 +30,11 @@ export default function DemoForm({ lang }: { lang: Lang }) {
     productOptions: PRODUCTS.map((p) => ({ value: p, label: p === "Full Suite" ? pick(lang, "Full Suite (all products)", "सबै उत्पादनहरू") : p })),
     message: pick(lang, "Anything you'd like us to know", "थप जानकारी"),
     messagePh: ta(lang, "placeholder", "Your current system, key challenges, or specific features you're looking for…"),
-    submit: pick(lang, "Send Demo Request →", "डेमो अनुरोध पठाउनुहोस् →"),
+    submit: pick(lang, "Send Demo Request", "डेमो अनुरोध पठाउनुहोस्"),
     sending: pick(lang, "Sending…", "पठाउँदै…"),
     sendError: pick(lang, "Sorry, we couldn't send your request. Please try again or call us at +977 9801905102.", "माफ गर्नुहोस्, अनुरोध पठाउन सकिएन। कृपया फेरि प्रयास गर्नुहोस् वा +977 9801905102 मा फोन गर्नुहोस्।"),
     required: pick(lang, "Please fill in all required fields.", "कृपया सबै आवश्यक फिल्डहरू भर्नुहोस्।"),
-    successTitle: pick(lang, "Request received!", "अनुरोध प्राप्त भयो!"),
+    successTitle: pick(lang, "Request received", "अनुरोध प्राप्त भयो"),
     successDesc: pick(lang, "Thank you. Our team will contact you within one business day to confirm your demo.", "धन्यवाद। हाम्रो टीमले एक कार्य दिनभित्र तपाईंलाई सम्पर्क गर्नेछ।"),
     meantime: t(lang, "In the meantime, feel free to call us at"),
   };

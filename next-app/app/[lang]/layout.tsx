@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono, Plus_Jakarta_Sans, Tiro_Devanagari_Hindi } from "next/font/google";
+import { IBM_Plex_Mono, IBM_Plex_Sans, Tiro_Devanagari_Hindi } from "next/font/google";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import Footer from "@/components/Footer";
@@ -7,10 +7,9 @@ import Navbar from "@/components/Navbar";
 import { LANGS, hasLang, pick } from "@/lib/i18n";
 import "../globals.css";
 
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-jakarta" });
-const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter" });
-const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-mono" });
-const tiro = Tiro_Devanagari_Hindi({ subsets: ["devanagari", "latin"], weight: "400", style: ["normal", "italic"], variable: "--font-tiro" });
+const plexSans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans" });
+const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
+const tiro = Tiro_Devanagari_Hindi({ subsets: ["devanagari", "latin"], weight: "400", style: ["normal"], variable: "--font-tiro" });
 
 export function generateStaticParams() {
   return LANGS.map((lang) => ({ lang }));
@@ -41,7 +40,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
-    <html lang={lang} className={`${jakarta.variable} ${inter.variable} ${mono.variable} ${tiro.variable}`}>
+    <html lang={lang} className={`${plexSans.variable} ${plexMono.variable} ${tiro.variable}`}>
       <body className={lang === "ne" ? "ne" : undefined}>
         <Navbar lang={lang} />
         {children}

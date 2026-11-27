@@ -1,19 +1,17 @@
-// Generated from the legacy index.html by scripts/convert_legacy.py, then maintained by hand.
 import Image from "next/image";
-import { type Lang, t, ta } from "@/lib/i18n";
+import { Bell, ChevronLeft, ChevronRight, CreditCard, QrCode, Receipt, UserCheck, Wallet } from "lucide-react";
 import PageEffects from "@/components/PageEffects";
+import { type Lang, t, ta } from "@/lib/i18n";
 
 export default function MobilePage({ lang }: { lang: Lang }) {
   return (
     <div id="page-mobile" className="page active">
       <section className="page-hero">
-        <div className="page-hero-bg" />
-        <div className="page-hero-grid" />
         <div className="page-hero-inner">
           <div>
-            <div className="page-hero-badge">📱 mBank Technologies · DevanaSoft</div>
+            <div className="page-hero-kicker">mBank Technologies · DevanaSoft</div>
             <h1 className="page-hero-title">{t(lang, "Mobile Banking")}</h1>
-            <p className="page-hero-lead">{t(lang, "Empowering Financial Institutions with Smart & Seamless Digital Banking Experiences")}</p>
+            <p className="page-hero-lead">{t(lang, "Member banking and payments on iOS and Android")}</p>
             <p className="page-hero-desc">
               {t(lang, "Premium Technologies, in collaboration with mBank Technologies Pvt. Ltd. and DevanaSoft Pvt. Ltd., delivers a complete mobile banking and payment solution designed to help cooperatives and financial institutions provide secure, convenient, and anytime-anywhere banking services to their members.")}
             </p>
@@ -22,7 +20,6 @@ export default function MobilePage({ lang }: { lang: Lang }) {
             </p>
           </div>
           <div className="app-stage" data-app-slider="">
-            <div className="app-stage-glow" aria-hidden="true" />
             <div className="app-slides">
               <figure className="app-slide is-active" data-name="mBank" data-note="mBank Technologies">
                 <Image src="/assets/images/products/mbank.png" width={704} height={957} loading="eager" alt={ta(lang, "alt", "mBank app on a phone")} />
@@ -32,12 +29,16 @@ export default function MobilePage({ lang }: { lang: Lang }) {
               </figure>
             </div>
             <div className="app-stage-bar">
-              <button type="button" className="app-nav" data-dir="-1" aria-label={ta(lang, "aria-label", "Previous app")}>‹</button>
+              <button type="button" className="app-nav" data-dir="-1" aria-label={ta(lang, "aria-label", "Previous app")}>
+                <ChevronLeft size={16} strokeWidth={1.5} aria-hidden="true" />
+              </button>
               <div className="app-caption">
                 <strong>mBank</strong>
                 <span>mBank Technologies</span>
               </div>
-              <button type="button" className="app-nav" data-dir="1" aria-label={ta(lang, "aria-label", "Next app")}>›</button>
+              <button type="button" className="app-nav" data-dir="1" aria-label={ta(lang, "aria-label", "Next app")}>
+                <ChevronRight size={16} strokeWidth={1.5} aria-hidden="true" />
+              </button>
             </div>
             <div className="app-dots">
               <button type="button" className="is-active" aria-label={ta(lang, "aria-label", "Show mBank")} />
@@ -52,11 +53,11 @@ export default function MobilePage({ lang }: { lang: Lang }) {
           <h2 className="section-title">
             {t(lang, "Banking that reaches members")}
             <br />
-            {t(lang, "beyond the branch.")}
+            {t(lang, "beyond the branch")}
           </h2>
           <div className="feature-grid">
             <div className="feature-item">
-              <div className="feature-item-icon">👤</div>
+              <div className="feature-item-icon" aria-hidden="true"><UserCheck size={18} strokeWidth={1.5} /></div>
               <div className="feature-item-title">{t(lang, "Account Access & Inquiry")}</div>
               <ul className="feature-list feature-item-desc">
                 <li>{t(lang, "Balance & Account Statement")}</li>
@@ -66,7 +67,7 @@ export default function MobilePage({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div className="feature-item">
-              <div className="feature-item-icon">💡</div>
+              <div className="feature-item-icon" aria-hidden="true"><Receipt size={18} strokeWidth={1.5} /></div>
               <div className="feature-item-title">{t(lang, "Digital Payments & Utility Services")}</div>
               <ul className="feature-list feature-item-desc">
                 <li>{t(lang, "NTC & Ncell Recharge / Bill Payments")}</li>
@@ -77,7 +78,7 @@ export default function MobilePage({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div className="feature-item">
-              <div className="feature-item-icon">👛</div>
+              <div className="feature-item-icon" aria-hidden="true"><Wallet size={18} strokeWidth={1.5} /></div>
               <div className="feature-item-title">{t(lang, "Wallet & Fund Transfer Integration")}</div>
               <ul className="feature-list feature-item-desc">
                 <li>{t(lang, "Wallet Loading (eSewa, Khalti, IME Pay, PrabhuPay & more)")}</li>
@@ -86,14 +87,7 @@ export default function MobilePage({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div className="feature-item">
-              <div className="feature-item-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1A7EFF" strokeWidth="1.75">
-                  <rect x="3" y="3" width="7" height="7" />
-                  <rect x="14" y="3" width="7" height="7" />
-                  <rect x="3" y="14" width="7" height="7" />
-                  <path d="M14 14h3.5v3.5H14zM18 18h3v3h-3z" />
-                </svg>
-              </div>
+              <div className="feature-item-icon" aria-hidden="true"><QrCode size={18} strokeWidth={1.5} /></div>
               <div className="feature-item-title">{t(lang, "QR Payment Solution")}</div>
               <ul className="feature-list feature-item-desc">
                 <li>{t(lang, "Secure QR-based Payments")}</li>
@@ -102,7 +96,7 @@ export default function MobilePage({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div className="feature-item">
-              <div className="feature-item-icon">🏧</div>
+              <div className="feature-item-icon" aria-hidden="true"><CreditCard size={18} strokeWidth={1.5} /></div>
               <div className="feature-item-title">{t(lang, "Cardless ATM Banking")}</div>
               <ul className="feature-list feature-item-desc">
                 <li>{t(lang, "Cardless Cash Withdrawal")}</li>
@@ -110,7 +104,7 @@ export default function MobilePage({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div className="feature-item">
-              <div className="feature-item-icon">🔔</div>
+              <div className="feature-item-icon" aria-hidden="true"><Bell size={18} strokeWidth={1.5} /></div>
               <div className="feature-item-title">{t(lang, "Alerts & Notifications")}</div>
               <ul className="feature-list feature-item-desc">
                 <li>{t(lang, "Deposit & Withdrawal Alerts")}</li>

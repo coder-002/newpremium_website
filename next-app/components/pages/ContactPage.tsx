@@ -1,20 +1,18 @@
 // Generated from the legacy index.html by scripts/convert_legacy.py, then maintained by hand.
-import type { CSSProperties } from "react";
-import DemoForm from "@/components/DemoForm";
 import Image from "next/image";
+import { ArrowUpRight, Globe, Mail, MapPin, Phone, Plus } from "lucide-react";
+import DemoForm from "@/components/DemoForm";
 import { type Lang, t, ta } from "@/lib/i18n";
 import PageEffects from "@/components/PageEffects";
 
 export default function ContactPage({ lang }: { lang: Lang }) {
   return (
     <div id="page-contact" className="page active">
-      <section className="page-hero" style={{ paddingBottom: "3rem" }}>
-        <div className="page-hero-bg" />
-        <div className="page-hero-grid" />
+      <section className="page-hero">
         <div className="page-hero-inner contact-hero-inner">
           <div>
-            <div className="page-hero-badge">{t(lang, "📅 Request a Demo")}</div>
-            <h1 className="page-hero-title">{t(lang, "Ready to Build a Smarter Digital Banking Future?")}</h1>
+            <div className="page-hero-kicker">{t(lang, "Request a Demo")}</div>
+            <h1 className="page-hero-title">{t(lang, "Schedule a Premium CBS walkthrough")}</h1>
             <p className="page-hero-desc">
               {t(lang, "Explore the power of Premium CBS — a complete cloud-based Core Banking Solution designed to connect your operations, digital channels, and customer services through one intelligent platform.")}
             </p>
@@ -30,14 +28,16 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <DemoForm lang={lang} />
             <div className="contact-info">
               <div>
-                <div className="contact-info-title">{t(lang, "Talk to us directly.")}</div>
+                <div className="contact-info-title">{t(lang, "Talk to us directly")}</div>
                 <div className="contact-info-desc">
                   {t(lang, "Whether you are exploring a Core Banking Solution for the first time or upgrading your existing system, our experts are here to understand your needs and provide honest guidance — with no pressure, just the right insights for your institution.")}
                 </div>
                 <div className="contact-info-desc">{t(lang, "Discover how Premium CBS can empower your institution with secure, efficient, and future-ready digital banking solutions.")}</div>
               </div>
               <div className="contact-card">
-                <div className="contact-card-icon"><Image src="/assets/images/icons/location.svg" width={20} height={20} alt="" unoptimized /></div>
+                <div className="contact-card-icon" aria-hidden="true">
+                  <MapPin size={18} strokeWidth={1.5} />
+                </div>
                 <div>
                   <div className="contact-card-title">{t(lang, "Office address")}</div>
                   <div className="contact-card-val">
@@ -48,10 +48,12 @@ export default function ContactPage({ lang }: { lang: Lang }) {
                 </div>
               </div>
               <div className="contact-card">
-                <div className="contact-card-icon"><Image src="/assets/images/icons/call.svg" width={20} height={20} alt="" unoptimized /></div>
+                <div className="contact-card-icon" aria-hidden="true">
+                  <Phone size={18} strokeWidth={1.5} />
+                </div>
                 <div>
                   <div className="contact-card-title">{t(lang, "Phone")}</div>
-                  <div className="contact-card-val">
+                  <div className="contact-card-val tabular">
                     <a href="tel:+9779801130700">+977 9801905102</a>
                     <br />
                     <a href="tel:+9779801130459">+977 9801-130459</a>
@@ -59,7 +61,9 @@ export default function ContactPage({ lang }: { lang: Lang }) {
                 </div>
               </div>
               <div className="contact-card">
-                <div className="contact-card-icon"><Image src="/assets/images/icons/email.svg" width={20} height={20} alt="" unoptimized /></div>
+                <div className="contact-card-icon" aria-hidden="true">
+                  <Mail size={18} strokeWidth={1.5} />
+                </div>
                 <div>
                   <div className="contact-card-title">{t(lang, "Email")}</div>
                   <div className="contact-card-val">
@@ -70,22 +74,24 @@ export default function ContactPage({ lang }: { lang: Lang }) {
                 </div>
               </div>
               <div className="contact-card">
-                <div className="contact-card-icon">🌐</div>
+                <div className="contact-card-icon" aria-hidden="true">
+                  <Globe size={18} strokeWidth={1.5} />
+                </div>
                 <div>
                   <div className="contact-card-title">{t(lang, "Follow us")}</div>
                   <div className="contact-card-val">{t(lang, "Updates, product news, and job openings.")}</div>
                   <div className="contact-social">
-                    <a className="contact-social-btn is-facebook" href="https://www.facebook.com/techpremium" target="_blank" rel="noopener" aria-label="Premium Technologies on Facebook">
+                    <a className="contact-social-btn is-facebook" href="https://www.facebook.com/techpremium" target="_blank" rel="noopener noreferrer" aria-label="Premium Technologies on Facebook">
                       <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z" />
                       </svg>
-                      Facebook{" "}
+                      <span>Facebook</span>
                     </a>
-                    <a className="contact-social-btn is-linkedin" href="https://www.linkedin.com/company/premium%C2%AE-technologies/" target="_blank" rel="noopener" aria-label="Premium Technologies on LinkedIn">
+                    <a className="contact-social-btn is-linkedin" href="https://www.linkedin.com/company/premium%C2%AE-technologies/" target="_blank" rel="noopener noreferrer" aria-label="Premium Technologies on LinkedIn">
                       <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M6.9 8.8H3.6V20h3.3V8.8zM5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.6c0-3-.7-5.1-4.1-5.1-1.6 0-2.7.9-3.2 1.7V8.8H10V20h3.3v-5.5c0-1.5.3-2.9 2.1-2.9s1.8 1.7 1.8 3V20h3.3v-6.4z" />
                       </svg>
-                      LinkedIn{" "}
+                      <span>LinkedIn</span>
                     </a>
                   </div>
                 </div>
@@ -115,15 +121,16 @@ export default function ContactPage({ lang }: { lang: Lang }) {
       </section>
       <div className="map-section">
         <div className="map-inner">
-          <div style={{ borderRadius: "16px", overflow: "hidden", border: "1px solid var(--border)", boxShadow: "0 4px 24px rgba(10,37,64,0.08)" } as CSSProperties}>
-            <div style={{ background: "var(--navy)", padding: "12px 16px", display: "flex", alignItems: "center", gap: "10px" } as CSSProperties}>
-              <span style={{ fontSize: "16px" }}>📍</span>
+          <div className="map-card">
+            <div className="map-header">
+              <MapPin className="map-header-icon" size={16} strokeWidth={1.5} aria-hidden="true" />
               <div>
-                <div style={{ fontFamily: "'Plus Jakarta Sans',sans-serif", fontWeight: "700", color: "white", fontSize: "13px" }}>{t(lang, "Premium Technologies Pvt. Ltd.")}</div>
-                <div style={{ fontSize: "11px", color: "rgba(255,255,255,0.5)" }}>{t(lang, "Subidhanagar 32, Tinkune, Kathmandu 44600")}</div>
+                <div className="map-header-title">{t(lang, "Premium Technologies Pvt. Ltd.")}</div>
+                <div className="map-header-sub">{t(lang, "Subidhanagar 32, Tinkune, Kathmandu 44600")}</div>
               </div>
-              <a href="https://www.google.com/maps?q=27.684529255037663,85.34576405767051" target="_blank" rel="noopener" style={{ marginLeft: "auto", fontSize: "12px", fontWeight: "600", color: "var(--blue-light)", textDecoration: "none", whiteSpace: "nowrap" } as CSSProperties}>
-                {t(lang, "Open in Maps →")}
+              <a href="https://www.google.com/maps?q=27.684529255037663,85.34576405767051" target="_blank" rel="noopener noreferrer" className="map-header-link">
+                <span>{t(lang, "Open in Maps")}</span>
+                <ArrowUpRight size={14} strokeWidth={1.5} aria-hidden="true" />
               </a>
             </div>
             <iframe className="map-frame" src={"https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s27.684529255037663,85.34576405767051!6i17!3m1!1sen!5m1!1sen"} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title={ta(lang, "title", "Premium Technologies office location — Tinkune, Kathmandu")}>
@@ -131,18 +138,18 @@ export default function ContactPage({ lang }: { lang: Lang }) {
           </div>
         </div>
       </div>
-      <section className="section faq-section">
+      <section id="faq" className="section faq-section">
         <div className="section-inner">
-          <div style={{ textAlign: "center", marginBottom: "0.5rem" }}>
-            <div className="section-eyebrow" style={{ display: "inline-block" }}>{t(lang, "FAQ")}</div>
+          <div style={{ textAlign: "center", marginBottom: "8px" }}>
+            <div className="section-eyebrow">{t(lang, "FAQ")}</div>
           </div>
           <h2 className="section-title" style={{ textAlign: "center" }}>{t(lang, "Frequently Asked Questions")}</h2>
           <div className="faq-list">
             <div className="faq-group-title">{t(lang, "About the Product")}</div>
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
-                {t(lang, "What is Premium CBS?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span>{t(lang, "What is Premium CBS?")}</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -153,7 +160,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "What services are included with Premium CBS?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "Premium CBS provides a complete banking ecosystem with integrated modules and services, including:")}</p>
@@ -173,7 +180,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Can Premium CBS support multiple branches?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -184,7 +191,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "How secure is Premium CBS?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "Premium CBS is built with a strong focus on security and reliability to protect financial data and transactions. The system includes:")}</p>
@@ -202,7 +209,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Can Premium CBS be customized according to institutional requirements?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -213,7 +220,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Is Premium CBS compliant with the latest NCRA directives?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "Yes. We continuously monitor NCRA circulars and regulatory directives to keep Premium CBS aligned with changing requirements.")}</p>
@@ -226,7 +233,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "How does the migration process from an existing software system to Premium CBS work?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "Premium Technologies follows a structured and secure migration process to ensure a smooth transition from your existing banking software to Premium CBS.")}</p>
@@ -259,7 +266,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Can existing data from our current software be migrated to Premium CBS?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -279,7 +286,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Will there be any disruption during the migration process?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -290,7 +297,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "How long does implementation take?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -302,7 +309,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Do you provide training and support after implementation?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>
@@ -313,7 +320,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "What kind of support do you provide after go-live?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "All Premium CBS clients receive continuous support through multiple channels, including:")}</p>
@@ -332,7 +339,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "What does the pricing look like?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "Premium CBS pricing is based on factors such as institution size, number of branches, required modules, and selected services.")}</p>
@@ -347,7 +354,7 @@ export default function ContactPage({ lang }: { lang: Lang }) {
             <div className="faq-item">
               <div className="faq-question" data-faq-toggle>
                 {t(lang, "Can we get a demo before implementation?")}{" "}
-                <span className="faq-arrow">+</span>
+                <span className="faq-arrow" aria-hidden="true"><Plus size={16} strokeWidth={1.5} /></span>
               </div>
               <div className="faq-answer">
                 <p>{t(lang, "Yes. Premium Technologies provides a personalized demonstration of Premium CBS before implementation.")}</p>

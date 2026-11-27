@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import type { Lang } from "@/lib/i18n";
 import { type PageKey, PAGE_PATHS, href, switchLangPath } from "@/lib/routes";
 
@@ -81,14 +82,17 @@ export default function Navbar({ lang }: { lang: Lang }) {
               setProductsOpen((open) => !open);
             }}
           >
-            {l.products} <span className="nav-caret">▾</span>
+            <span>{l.products}</span>
+            <span className="nav-caret" aria-hidden="true">
+              <ChevronDown size={14} strokeWidth={1.5} />
+            </span>
           </a>
           <ul className="nav-dropdown">
             <li className="nav-dropdown-panel">
               {PRODUCT_LINKS.map((p) => (
                 <Link key={p.page} href={href(lang, p.page)} className={isActive(p.page) ? "active" : undefined} onClick={closeAll}>
-                  {p.label}
-                  {p.isNew && <> <span className="nav-chip">{l.isNew}</span></>}
+                  <span>{p.label}</span>
+                  {p.isNew && <span className="nav-meta-tag">{l.isNew}</span>}
                 </Link>
               ))}
             </li>
